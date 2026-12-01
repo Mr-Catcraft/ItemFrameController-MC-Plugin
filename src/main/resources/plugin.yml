@@ -1,4 +1,21 @@
-name: ItemFrameControllerPlugin
-version: '1.0.0'
-main: core.mr_catcraft.itemframecontrollerplugin.ItemFrameControllerPlugin
+name: ItemFrameController
+version: '1.1.0'
+main: dev.mrcatcraft.ItemFrameController
 api-version: '1.16'
+description: Controls item frame interactions and protection in selected worlds.
+author: Mr_Catcraft
+
+commands:
+  itemframecontroller:
+    description: Manage ItemFrameController settings and restricted worlds.
+    aliases: [ifc]
+    permission: itemframecontroller.admin
+    usage: /<command> <reload|list|addworld|removeworld>
+
+permissions:
+  itemframecontroller.admin:
+    description: Allows using ItemFrameController administrative commands.
+    default: op
+  itemframecontroller.bypass:
+    description: Allows bypassing item frame restrictions in protected worlds.
+    default: op
